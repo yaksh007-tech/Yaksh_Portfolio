@@ -1,0 +1,1 @@
+{"author":"Barot Yaksh","description":"Barot Yaksh — portfolio of web, AI/ML and IoT projects, with live sites and GitHub repos.","engines":{"node":">=18"},"main":"server.js","name":"yaksh-portfolio","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
