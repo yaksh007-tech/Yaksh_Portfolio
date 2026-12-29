@@ -24,5 +24,5 @@ Deployed on Render (free tier) from `render.yaml` as a Node web service; pushes 
 ## Contact
 
 - GitHub: https://github.com/25ai002-cmd
-- LinkedIn: https://linkedin.com/in/yaksh-barot
+- LinkedIn: https://linkedin.com/in/yaksh-barot-2007t
 - Email: 25ai002@sxca.edu.in
