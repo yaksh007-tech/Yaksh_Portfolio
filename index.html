@@ -239,19 +239,25 @@
   @media(max-width:640px){.filter-count{flex:1 1 100%;margin-left:0}.filter{padding:11px 13px;font-size:11px}}
 
   /* ---------- projects: editorial case studies ---------- */
+  /* 01 head + filters: tops aligned, count on the same baseline row */
+  #work .sec-head{align-items:start}
+  #work .sec-sub{padding-top:10px}
+  #work .filters{margin-bottom:22px}
   .index{border-bottom:2px solid var(--line-dark)}
+  /* text column and figure box share the same top and bottom edges:
+     the row stretches, buttons pin to the box's bottom edge */
   .row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));
-    gap:clamp(22px,3vw,44px);padding:clamp(34px,4vw,52px) 0;
-    border-top:1px solid var(--line-dark);align-items:start}
+    gap:clamp(24px,3vw,44px);padding:clamp(36px,4vw,48px) 0;
+    border-top:1px solid var(--line-dark);align-items:stretch}
   .row .panel{grid-column:1/8}
-  .row .main{grid-column:8/13;min-width:0;padding-top:6px}
+  .row .main{grid-column:8/13;min-width:0;display:flex;flex-direction:column}
   .row.alt .main{grid-column:1/6}
   .row.alt .panel{grid-column:6/13}
   .row.flagship .main{grid-column:1/6}
   .row.flagship .panel{grid-column:6/13}
-  .row .top-line{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;
-    border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:20px}
-  .row .num{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:30px;
+  .row .top-line{display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+    min-height:34px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:20px}
+  .row .num{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:26px;
     letter-spacing:-.03em;line-height:1}
   .row .cat{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:11.5px;letter-spacing:.06em;
     text-transform:uppercase;color:var(--grey)}
@@ -259,18 +265,20 @@
     font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:10.5px;font-weight:600;
     letter-spacing:.05em;text-transform:uppercase;background:#0a0a0a;color:#fff;padding:6px 11px}
   .status-pill .pill-dot{width:7px;height:7px;background:#fff;flex:none}
-  .row h3{font-weight:800;letter-spacing:-.035em;line-height:1.0;margin:0;
-    font-size:clamp(32px,3.8vw,56px)}
-  .row.flagship h3{font-size:clamp(56px,6.6vw,96px)}
-  .row p.desc{color:#333;margin:18px 0 0;max-width:56ch;font-size:15.5px}
-  .row ul.feats{margin:22px 0 0;padding:0;list-style:none;display:grid;
-    grid-template-columns:1fr 1fr;gap:9px 26px}
-  .row ul.feats li{color:#333;font-size:14.5px;padding-left:22px;position:relative}
+  .row h3{font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:0;
+    font-size:clamp(30px,3.2vw,46px);text-wrap:balance}
+  .row.flagship h3{font-size:clamp(52px,5.6vw,80px)}
+  .row p.desc{color:#333;margin:16px 0 0;max-width:54ch;font-size:15.5px;line-height:1.65}
+  .row ul.feats{margin:20px 0 0;padding:0;list-style:none;display:grid;
+    grid-template-columns:1fr 1fr;gap:8px 24px}
+  .row ul.feats li{color:#333;font-size:14.5px;line-height:1.5;padding-left:22px;position:relative}
   .row ul.feats li::before{content:"—";position:absolute;left:0;color:var(--faint)}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
   .tag{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.05em;
     text-transform:uppercase;color:#262626;border:1px solid var(--line);padding:7px 11px}
-  .row .foot{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
+  /* buttons sit on the figure box's bottom edge, equal widths, one baseline */
+  .row .foot{margin-top:auto;padding-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+  .row .foot .link-btn,.row .foot .no-link{flex:1 1 150px;justify-content:center;text-align:center}
   .link-btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;
     font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.04em;
     text-transform:uppercase;font-weight:600;padding:15px 22px;min-height:50px;
@@ -291,9 +299,9 @@
 
   /* figure panel — monochrome, inverts on hover */
   .panel{position:relative;border:1px solid var(--line-dark);background:var(--soft);
-    height:320px;display:grid;place-items:center;overflow:hidden;color:#0a0a0a;
+    min-height:320px;display:grid;place-items:center;overflow:hidden;color:#0a0a0a;
     transition:background-color .45s ease,color .45s ease}
-  .row.flagship .panel{height:340px}
+  .row.flagship .panel{min-height:340px}
   .panel::before{content:"";position:absolute;inset:0;
     background-image:linear-gradient(90deg,rgba(10,10,10,.07) 1px,transparent 1px),
                      linear-gradient(rgba(10,10,10,.07) 1px,transparent 1px);
@@ -302,38 +310,45 @@
   .panel:hover::before{opacity:.25;
     background-image:linear-gradient(90deg,rgba(255,255,255,.16) 1px,transparent 1px),
                      linear-gradient(rgba(255,255,255,.16) 1px,transparent 1px)}
-  .panel svg{position:relative;width:min(42%,230px);height:auto;max-height:64%;
+  .panel svg{position:relative;width:min(38%,210px);height:auto;max-height:58%;
     transition:transform .55s cubic-bezier(.22,1,.36,1)}
-  .row.flagship .panel svg{width:min(48%,260px)}
+  .row.flagship .panel svg{width:min(44%,240px)}
   .panel:hover svg{transform:scale(1.06)}
   .panel .badge{position:absolute;top:0;left:0;z-index:2;display:inline-flex;align-items:center;gap:8px;
     font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:10.5px;letter-spacing:.055em;
-    text-transform:uppercase;padding:8px 12px;border-right:1px solid currentColor;
-    border-bottom:1px solid currentColor;max-width:calc(100% - 90px)}
+    line-height:1.25;text-transform:uppercase;padding:9px 12px;border-right:1px solid currentColor;
+    border-bottom:1px solid currentColor;max-width:calc(100% - 76px)}
   .panel .badge .pulse-dot{width:7px;height:7px;background:currentColor;flex:none}
-  .panel .fig{position:absolute;bottom:0;right:0;z-index:2;padding:8px 12px;
-    border-left:1px solid currentColor;border-top:1px solid currentColor;
+  .panel .fig{position:absolute;bottom:0;right:0;z-index:2;padding:9px 12px;
+    border-left:1px solid currentColor;border-top:1px solid currentColor;line-height:1.25;
     font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:10.5px;letter-spacing:.055em}
   .panel .plus{position:absolute;z-index:2;font-family:"Inter","Helvetica Neue",Arial,sans-serif;
     font-size:15px;line-height:1;opacity:.55}
-  .panel .plus.tl{top:12px;right:14px}.panel .plus.bl{bottom:12px;left:14px}
+  .panel .plus.tl{top:10px;right:14px}.panel .plus.bl{bottom:10px;left:14px}
 
   @media(max-width:1020px){
     .row .panel{grid-column:1/7}.row .main{grid-column:7/13}
     .row.alt .main{grid-column:1/7}.row.alt .panel{grid-column:7/13}
     .row.flagship .main{grid-column:1/7}.row.flagship .panel{grid-column:7/13}
-    .panel{height:280px}.row.flagship .panel{height:300px}
+    .panel{min-height:280px}.row.flagship .panel{min-height:300px}
   }
   @media(max-width:760px){
-    .row,.row.alt,.row.flagship{grid-template-columns:minmax(0,1fr);gap:22px;padding:32px 0}
-    .row .panel,.row.alt .panel,.row.flagship .panel{grid-column:1;order:1;height:212px}
-    .row .main,.row.alt .main,.row.flagship .main{grid-column:1;order:2;padding-top:0}
-    .row h3{font-size:clamp(30px,8.6vw,40px)}
-    .row.flagship h3{font-size:clamp(48px,14vw,64px)}
-    .panel svg{width:min(44%,190px)}.row.flagship .panel svg{width:min(48%,210px)}
+    #work .sec-sub{padding-top:2px}
+    .row,.row.alt,.row.flagship{grid-template-columns:minmax(0,1fr);gap:20px;padding:30px 0}
+    .row .panel,.row.alt .panel,.row.flagship .panel{grid-column:1;order:1;height:212px;min-height:212px}
+    .row .main,.row.alt .main,.row.flagship .main{grid-column:1;order:2}
+    .row .top-line{margin-bottom:16px}
+    .row h3{font-size:clamp(29px,8.2vw,38px)}
+    .row.flagship h3{font-size:clamp(46px,13vw,60px)}
+    .row p.desc{margin-top:14px}
+    .panel svg{width:min(42%,180px)}.row.flagship .panel svg{width:min(46%,200px)}
+    .row ul.feats{grid-template-columns:1fr 1fr;gap:7px 18px;margin-top:18px}
+    .tags{margin-top:20px}
+    .row .foot{flex-direction:column;align-items:stretch;padding-top:22px;gap:8px}
+    .row .foot .link-btn,.row .foot .no-link{flex:none;justify-content:center;width:100%;text-align:center}
+  }
+  @media(max-width:420px){
     .row ul.feats{grid-template-columns:1fr}
-    .row .foot{flex-direction:column;align-items:stretch}
-    .row .link-btn,.row .no-link{justify-content:center;width:100%;text-align:center}
   }
 
   /* ---------- skills ---------- */
