@@ -62,10 +62,10 @@
   #preloader .pre-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.07em;text-transform:uppercase}
   #preloader .pre-name{font-family:"Inter Tight",sans-serif;font-weight:800;text-transform:uppercase;
-    letter-spacing:-.04em;line-height:.85;font-size:clamp(52px,11vw,150px)}
+    letter-spacing:-.04em;line-height:.85;font-size:clamp(40px,8vw,104px)}
   #preloader .pre-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
   #preloader .pre-count{font-family:"Inter Tight",sans-serif;font-weight:800;
-    font-size:clamp(64px,12vw,160px);line-height:.85;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+    font-size:clamp(48px,9vw,112px);line-height:.85;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
   #preloader .pre-hint{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.06em;
     text-transform:uppercase;color:var(--grey);text-align:right}
   #preloader .pre-bar{height:2px;background:var(--line);margin-top:22px}
@@ -85,8 +85,7 @@
   .nav-links{margin-left:auto;display:flex;align-items:center;gap:2px}
   .nav-links a{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.045em;
     text-transform:uppercase;text-decoration:none;padding:10px 13px;min-height:44px;
-    display:inline-flex;align-items:center;gap:7px;position:relative}
-  .nav-links a i{font-style:normal;color:var(--faint);font-size:10px}
+    display:inline-flex;align-items:center;position:relative}
   .nav-links a::after{content:"";position:absolute;left:13px;right:13px;bottom:7px;height:2px;
     background:#0a0a0a;transform:scaleX(0);transform-origin:right;
     transition:transform .35s cubic-bezier(.22,1,.36,1)}
@@ -99,7 +98,6 @@
   @media(max-width:640px){
     .nav-in{gap:6px}
     .nav-links a{padding:10px 6px;font-size:10.5px;letter-spacing:.03em}
-    .nav-links a i{display:none}
     .brand .mark{font-size:17px}
   }
   @media(max-width:380px){.nav-links a{padding:10px 4px;font-size:10px}}
@@ -188,7 +186,7 @@
   .stat{padding:26px 24px 28px 0}
   .stat+.stat{border-left:1px solid var(--line);padding-left:24px}
   .stat .num{font-family:"Inter Tight",sans-serif;font-weight:800;letter-spacing:-.04em;
-    font-size:clamp(46px,5.4vw,80px);line-height:.95;font-variant-numeric:tabular-nums}
+    font-size:clamp(36px,4vw,58px);line-height:.95;font-variant-numeric:tabular-nums}
   .stat .num .suffix{font-size:.42em;font-weight:700;letter-spacing:-.02em}
   .stat .lab{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.05em;
     text-transform:uppercase;color:var(--grey);margin-top:14px;line-height:1.8}
@@ -208,21 +206,21 @@
 
   /* ---------- sections ---------- */
   section{padding:clamp(72px,9vw,128px) 0 0}
-  .sec-head{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,340px);
+  .sec-head{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,340px);
     gap:clamp(20px,4vw,56px);align-items:end;border-top:2px solid var(--line-dark);
     padding-top:22px;margin-bottom:clamp(36px,5vw,60px)}
   .sec-no{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.07em;
-    text-transform:uppercase;line-height:1.9}
-  .sec-no b{display:block;font-family:"Inter Tight",sans-serif;font-size:44px;font-weight:800;
-    letter-spacing:-.03em;line-height:1}
+    text-transform:uppercase;line-height:1.9;margin:0;color:var(--grey)}
+  .sec-no b{display:block;font-family:"Inter Tight",sans-serif;font-size:20px;font-weight:800;white-space:nowrap;
+    letter-spacing:-.02em;line-height:1.05;text-transform:uppercase;margin-bottom:9px;color:var(--ink)}
   h2{font-weight:800;letter-spacing:-.04em;line-height:.96;margin:0;
-    font-size:clamp(42px,6.4vw,92px)}
+    font-size:clamp(32px,4.6vw,64px)}
   h2 .outline{color:transparent;-webkit-text-stroke:2px #0a0a0a}
   .sec-sub{color:#333;margin:0;font-size:15.5px;max-width:38ch;justify-self:end}
-  @media(max-width:900px){.sec-head{grid-template-columns:84px minmax(0,1fr)}
+  @media(max-width:900px){.sec-head{grid-template-columns:118px minmax(0,1fr)}
     .sec-sub{grid-column:2;justify-self:start;max-width:56ch}}
   @media(max-width:560px){.sec-head{grid-template-columns:minmax(0,1fr);gap:14px}
-    .sec-sub{grid-column:auto}.sec-no b{display:inline;font-size:20px;margin-right:10px}}
+    .sec-sub{grid-column:auto}.sec-no b{font-size:19px;margin-bottom:5px}}
 
   /* filters */
   .filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
@@ -253,7 +251,7 @@
   .row .main{min-width:0;display:flex;flex-direction:column}
   .row .top-line{display:flex;align-items:center;gap:14px;flex-wrap:wrap;
     min-height:34px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
-  .row .num{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:26px;
+  .row .num{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:21px;
     letter-spacing:-.03em;line-height:1}
   .row .cat{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:11.5px;letter-spacing:.06em;
     text-transform:uppercase;color:var(--grey)}
@@ -262,8 +260,8 @@
     letter-spacing:.05em;text-transform:uppercase;background:#0a0a0a;color:#fff;padding:6px 11px}
   .status-pill .pill-dot{width:7px;height:7px;background:#fff;flex:none}
   .row h3{font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:0;
-    font-size:clamp(34px,3.6vw,52px);text-wrap:balance}
-  .row.flagship h3{font-size:clamp(56px,6vw,84px)}
+    font-size:clamp(28px,2.8vw,40px);text-wrap:balance}
+  .row.flagship h3{font-size:clamp(40px,4.4vw,60px)}
   .row p.desc{color:#333;margin:14px 0 0;max-width:58ch;font-size:16.5px;line-height:1.7}
   .row ul.feats{margin:16px 0 0;padding:0;list-style:none;display:grid;
     grid-template-columns:1fr 1fr;gap:8px 24px}
@@ -339,8 +337,8 @@
     .row.flagship .panel{height:168px;min-height:168px}
     .row .main,.row.alt .main,.row.flagship .main{order:2}
     .row .top-line{margin-bottom:14px}
-    .row h3{font-size:clamp(32px,8.6vw,42px)}
-    .row.flagship h3{font-size:clamp(48px,13vw,62px)}
+    .row h3{font-size:clamp(26px,7vw,34px)}
+    .row.flagship h3{font-size:clamp(38px,10.5vw,50px)}
     .row p.desc{margin-top:12px;font-size:16px;line-height:1.68}
     .panel svg{width:min(36%,140px)}.row.flagship .panel svg{width:min(40%,160px)}
     .row ul.feats{grid-template-columns:1fr 1fr;gap:7px 18px;margin-top:16px}
@@ -357,11 +355,11 @@
   .skill-row{display:grid;grid-template-columns:90px minmax(0,300px) minmax(0,1fr) 170px;
     gap:clamp(18px,3vw,44px);padding:34px 0;border-top:1px solid var(--line-dark);align-items:start}
   .skill-row .s-no{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.05em;padding-top:10px}
-  .skill-row h3{font-size:clamp(26px,2.8vw,38px);font-weight:800;letter-spacing:-.03em;margin:0;line-height:1.05}
+  .skill-row h3{font-size:clamp(22px,2.2vw,30px);font-weight:800;letter-spacing:-.03em;margin:0;line-height:1.05}
   .skill-row .s-desc{color:var(--grey);font-size:14.5px;margin:9px 0 0}
   .skill-row .tags{margin-top:4px}
   .s-meter{text-align:right}
-  .s-meter .s-count{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:44px;
+  .s-meter .s-count{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:34px;
     letter-spacing:-.03em;line-height:1}
   .s-meter .s-count small{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:10.5px;font-weight:500;
     letter-spacing:.055em;text-transform:uppercase;color:var(--grey);display:block;margin-top:7px}
@@ -379,7 +377,7 @@
   .j-when{font-family:"Inter","Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.055em;
     text-transform:uppercase;padding-top:10px;line-height:1.9}
   .j-row.dim .j-when{color:var(--grey)}
-  .j-row h3{font-size:clamp(25px,2.9vw,38px);font-weight:800;letter-spacing:-.03em;margin:0;line-height:1.1}
+  .j-row h3{font-size:clamp(22px,2.2vw,30px);font-weight:800;letter-spacing:-.03em;margin:0;line-height:1.1}
   .j-org{color:var(--grey);font-weight:500;margin-top:8px;font-size:15px}
   .j-row p{color:#333;margin:6px 0 0;font-size:15.5px;max-width:56ch}
   @media(max-width:860px){.j-row{grid-template-columns:170px minmax(0,1fr)}
@@ -397,9 +395,9 @@
     padding:32px 12px 32px 0;border-top:1px solid var(--line-dark);align-items:start;
     transition:background-color .28s ease,padding-left .3s cubic-bezier(.22,1,.36,1)}
   .svc-row:hover{background:var(--soft);padding-left:14px}
-  .svc-no{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:30px;
+  .svc-no{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:24px;
     letter-spacing:-.03em;line-height:1;color:var(--orange)}
-  .svc-row h3{font-size:clamp(25px,2.9vw,38px);font-weight:800;letter-spacing:-.03em;
+  .svc-row h3{font-size:clamp(22px,2.2vw,30px);font-weight:800;letter-spacing:-.03em;
     margin:0;line-height:1.08}
   .svc-row p{color:#333;margin:12px 0 0;font-size:15.5px;max-width:52ch}
   .svc-row .svc-mark{display:block;width:34px;height:4px;background:var(--orange);margin-top:18px}
@@ -450,11 +448,11 @@
   }
 
   /* ---------- contact ---------- */
-  .contact-head h2{font-size:clamp(52px,8.6vw,124px)}
+  .contact-head h2{font-size:clamp(36px,5.4vw,72px)}
   .contact-head .sec-sub{margin-top:24px;max-width:52ch;font-size:16.5px;justify-self:start}
   .email-big{display:inline-block;margin-top:36px;font-family:"Inter Tight",sans-serif;
-    font-weight:800;letter-spacing:-.035em;font-size:clamp(24px,4.8vw,58px);
-    text-decoration:none;line-height:1.15;overflow-wrap:anywhere;position:relative;padding-bottom:6px}
+    font-weight:800;letter-spacing:-.03em;font-size:clamp(19px,3.1vw,38px);
+    text-decoration:none;line-height:1.15;white-space:nowrap;position:relative;padding-bottom:6px}
   .email-big::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:#0a0a0a;
     transform-origin:right;transition:transform .45s cubic-bezier(.22,1,.36,1)}
   .email-big:hover::after{transform:scaleX(0)}
@@ -467,8 +465,8 @@
     text-transform:uppercase;color:var(--grey);transition:color .28s ease}
   .c-row:hover .c-lab{color:#bdbdbd}
   .c-row .c-val{font-family:"Inter Tight",sans-serif;font-weight:700;
-    font-size:clamp(18px,2.6vw,28px);letter-spacing:-.02em;overflow-wrap:anywhere}
-  .c-row .c-arr{font-size:26px;text-align:right;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+    font-size:clamp(16px,2vw,22px);letter-spacing:-.02em;overflow-wrap:anywhere}
+  .c-row .c-arr{font-size:20px;text-align:right;transition:transform .3s cubic-bezier(.22,1,.36,1)}
   .c-row:hover .c-arr{transform:translate(4px,-4px)}
   @media(max-width:680px){.c-row{grid-template-columns:minmax(0,1fr) 40px;padding:22px 4px}
     .c-row .c-lab{grid-column:1/3}.c-row:hover{padding-left:12px}}
@@ -488,11 +486,18 @@
     background:#fff;transform:scaleX(0);transform-origin:right;
     transition:transform .35s cubic-bezier(.22,1,.36,1)}
   .foot-links a:hover::after{transform:scaleX(1);transform-origin:left}
+  /* Sized from the actual content width (viewport minus page padding):
+     "BAROT YAKSH" measures ~6.6em wide in Inter Tight 800 at this tracking,
+     so dividing by 6.95 fills ~95% of the column — full word, balanced
+     margins, never clipped at any width. Cap matches the 1440px wrap. */
   .foot-word{font-family:"Inter Tight",sans-serif;font-weight:800;text-transform:uppercase;
-    letter-spacing:-.045em;line-height:.8;text-align:center;white-space:nowrap;
-    font-size:clamp(56px,14.6vw,216px);margin:44px 0 -0.1em;user-select:none}
+    letter-spacing:-.04em;line-height:.92;text-align:center;white-space:nowrap;
+    width:100%;max-width:100%;
+    font-size:clamp(34px,calc((100vw - 2*var(--pad)) / 6.95),191px);
+    margin:clamp(38px,5vw,58px) 0 clamp(30px,4vw,46px);user-select:none}
   .foot-word .outline{color:transparent;-webkit-text-stroke:2px #fff}
-  @media(max-width:640px){.foot-in{flex-direction:column}.foot-links a{padding:10px 8px}}
+  @media(max-width:640px){.foot-in{flex-direction:column}.foot-links a{padding:10px 8px}
+    .foot-word .outline{-webkit-text-stroke-width:1.2px}}
 
   /* professional label weights — Inter semibold, no typewriter face anywhere */
   #preloader .pre-top,#preloader .pre-hint,.brand small,.nav-links a,.nav-clock,
@@ -537,11 +542,11 @@
       <small>Ahmedabad, India</small>
     </a>
     <div class="nav-links">
-      <a href="#work"><i>01</i>Work</a>
-      <a href="#skills"><i>02</i>Skills</a>
-      <a href="#services"><i>03</i>Services</a>
-      <a href="#journey"><i>04</i>Journey</a>
-      <a href="#contact"><i>05</i>Contact</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
     </div>
     <span class="nav-clock">Ahmedabad <b class="clock-num js-clock">--:--:--</b> IST</span>
   </div>
@@ -604,11 +609,11 @@
 </header>
 
 <main>
-  <!-- ================= 01 · WORK ================= -->
+  <!-- ================= WORK ================= -->
   <section id="work">
     <div class="wrap">
       <div class="sec-head">
-        <p class="sec-no"><b>01</b>Work<br>Fig. 01–12</p>
+        <p class="sec-no"><b>Work</b>Fig. 01–12</p>
         <h2>Things I've <span class="outline">actually</span> built.</h2>
         <p class="sec-sub">Finance trackers, booking platforms, NFC cards, a desk robot that listens for claps — filter by the kind of building you're curious about.</p>
       </div>
@@ -939,11 +944,11 @@
     </div>
   </section>
 
-  <!-- ================= 02 · SKILLS ================= -->
+  <!-- ================= SKILLS ================= -->
   <section id="skills">
     <div class="wrap">
       <div class="sec-head">
-        <p class="sec-no"><b>02</b>Skills<br>6 groups</p>
+        <p class="sec-no"><b>Skills</b>6 groups</p>
         <h2>What I <span class="outline">build</span> with.</h2>
         <p class="sec-sub">From a React dashboard to a servo-driven robot head — the stack changes, the habit of shipping doesn't.</p>
       </div>
@@ -1021,11 +1026,11 @@
     </div>
   </section>
 
-  <!-- ================= 03 · SERVICES ================= -->
+  <!-- ================= SERVICES ================= -->
   <section id="services">
     <div class="wrap">
       <div class="sec-head">
-        <p class="sec-no"><b>03</b>Services<br>4 services</p>
+        <p class="sec-no"><b>Services</b>4 services</p>
         <h2>Services I <span class="outline">offer.</span></h2>
         <p class="sec-sub">The same four services printed on my business card — websites, software, NFC cards and AI video, built and shipped from Ahmedabad.</p>
       </div>
@@ -1104,11 +1109,11 @@
     </div>
   </section>
 
-  <!-- ================= 04 · JOURNEY ================= -->
+  <!-- ================= JOURNEY ================= -->
   <section id="journey">
     <div class="wrap">
       <div class="sec-head">
-        <p class="sec-no"><b>04</b>Journey<br>2025 — Now</p>
+        <p class="sec-no"><b>Journey</b>2025 — Now</p>
         <h2>Experience &amp; <span class="outline">education.</span></h2>
         <p class="sec-sub">Ahmedabad, IN — studying AI &amp; ML formally while shipping products alongside.</p>
       </div>
@@ -1137,11 +1142,11 @@
     </div>
   </section>
 
-  <!-- ================= 05 · CONTACT ================= -->
+  <!-- ================= CONTACT ================= -->
   <section id="contact">
     <div class="wrap">
       <div class="sec-head">
-        <p class="sec-no"><b>05</b>Contact<br>Easy to reach</p>
+        <p class="sec-no"><b>Contact</b>Easy to reach</p>
         <h2>Let's build<br>something <span class="outline">real.</span></h2>
         <p class="sec-sub">Ahmedabad, IN</p>
       </div>
@@ -1194,7 +1199,7 @@
 <footer>
   <div class="wrap">
     <div class="foot-in">
-      <p><b>Barot Yaksh</b> — Aspiring Software Developer &amp; AI/ML Enthusiast<br>Ahmedabad, India · <span class="clock-num js-clock">--:--:--</span> IST · Portfolio Vol. 01 · Dec 2026</p>
+      <p><b>Barot Yaksh</b> — Aspiring Software Developer &amp; AI/ML Enthusiast</p>
       <div class="foot-links">
         <a href="#work">Work</a>
         <a href="#skills">Skills</a>
