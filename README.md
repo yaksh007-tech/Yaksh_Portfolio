@@ -2,7 +2,7 @@
 
 Personal portfolio of **Barot Yaksh** — aspiring software developer & AI/ML enthusiast based in Ahmedabad, India.
 
-Premium Swiss editorial / brutalist design — strict black-and-white, oversized typography, 1px grid, large B&W portrait — fully responsive for mobile, tablet and laptop. It showcases 12 featured projects (LifeSync, Instant Printing ATM, Society Maintenance, Sportify Arena, RestaurantOS, TapNova, StudyAI, AI Image Classification, Sentiment Analytics, Pathfinding Visualizer, Smart Water Tank Monitor, ESP8266 Desk Robot) with GitHub repo and live site links.
+Premium Swiss editorial / brutalist design — strict black-and-white, oversized typography, 1px grid, large B&W portrait — fully responsive for mobile, tablet and laptop. It showcases 13 featured projects (LifeSync, Instant Printing ATM, Society Maintenance, Sportify Arena, RestaurantOS, TapNova, DAITRA Couture, StudyAI, AI Image Classification, Sentiment Analytics, Pathfinding Visualizer, Smart Water Tank Monitor, ESP8266 Desk Robot) with GitHub repo and live site links.
 
 ## Stack
 
