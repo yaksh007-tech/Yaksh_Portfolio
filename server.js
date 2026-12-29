@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const PORT = process.env.PORT || 3000;
+const OG_IMAGE = Buffer.from(require('./og-image-data'), 'base64');
 const ROOT = __dirname;
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -26,6 +27,14 @@ const server = http.createServer((req, res) => {
   if (urlPath === '/health') {
     res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
     return res.end(JSON.stringify({ ok: true }));
+  }
+  if (urlPath === '/og-image.png') {
+    res.writeHead(200, {
+      'Content-Type': 'image/png',
+      'Content-Length': OG_IMAGE.length,
+      'Cache-Control': 'public, max-age=86400'
+    });
+    return res.end(OG_IMAGE);
   }
   if (urlPath === '/') urlPath = '/index.html';
 
